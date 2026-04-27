@@ -115,6 +115,8 @@ See [docs/PROJECT_STRUCTURE.md](docs/PROJECT_STRUCTURE.md) for a full breakdown 
 
 **Institution:** Arab Academy for Science, Technology and Maritime Transport
 **Department:** Computer Science — Cyber Security
+**Subject:** Prof. Training In Mobile App Programming
+**Year:** September 2024
 
 ---
 

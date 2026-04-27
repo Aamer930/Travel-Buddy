@@ -5,6 +5,7 @@
 
 **Arab Academy for Science, Technology and Maritime Transport**
 Faculty of Computer Science — Cyber Security
+**Subject:** Prof. Training In Mobile App Programming
 
 **Supervised by:** Dr. Abdelrahman Abo El Nasr
 
@@ -271,4 +272,4 @@ The modular architecture, component-based UI design, and unidirectional data flo
 ---
 
 _Arab Academy for Science, Technology and Maritime Transport — Computer Science, Cyber Security_
-_Supervised by Dr. Abdelrahman Abo El Nasr_
+_Supervised by Dr. Abdelrahman Abo El Nasr — September 2024_
